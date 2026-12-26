@@ -1,0 +1,12 @@
+node_modules/
+server/data/*.sqlite
+server/data/*.sqlite-shm
+server/data/*.sqlite-wal
+.env
+*.log
+# local build secrets (provide BUNDLE_KEY via env when deploying)
+server/data/.bundle-key
+# frontend plaintext source stays on the build machine
+src-client/
+# local debug console stays on your machine
+local-tools/

@@ -1,0 +1,21 @@
+{
+  "name": "triangle-lies",
+  "version": "1.0.0",
+  "description": "三角谎言 - 3-6 人社交推理语音投票网页游戏",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "pack:questions": "node scripts/pack-questions.js",
+    "build:cloud": "node scripts/build-cloud.js",
+    "test": "node scripts/e2e-test.js && node scripts/test-cloud.js && node scripts/e2e-features.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  }
+}
