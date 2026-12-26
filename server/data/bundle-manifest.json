@@ -1,0 +1,23 @@
+{
+  "v": 1798291485713,
+  "sig": "42d2787254281b4448885851e85581b68e6149885ae14c8af54735c2cd26467e",
+  "plainHashes": {
+    "css/style.css": "e37f4a75775dfd08da49bb7b33551272e902fa15ad4207ed1bb040ac7b2b4c79",
+    "index.html": "f6bb5f4dfbfd0d8ac1e796e7026b826bdb7454060cf49af4819fef906a9195a6",
+    "js/app.js": "fe008199a66451c1dd8fdf369e395c1d75d2eaaeb6a25a934e1bedc88cd7f72c",
+    "js/stage.js": "af8534730c9221cf9921662f58f43afcea973b8fb7b3836f7a71f49d3c658356",
+    "js/webrtc.js": "01837d5409d8f54a823d03cd46478a3c957601b3b9f86c42a1da72766ccfa9a0",
+    "vendor/three.core.js": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7",
+    "vendor/three.module.js": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+  },
+  "cipherHashes": {
+    "css/style.css": "bb13ff99967b5b18c64e02d55358171ee584a3a159ba96f267d1fb3e04cb5120",
+    "index.html": "0991903a8b607050052ff12922d42f9d74f2a4b1f4e8d4256a285b8f1bc0f66a",
+    "js/app.js": "0994ae8d84ac649fc288e1eb0bd08dbe40d1b21e44d2929ad0dfe0923f381325",
+    "js/stage.js": "6966e253297285f306da68cab543005c64f324f489b24573261cfc3b1716367d",
+    "js/webrtc.js": "1bc4900425cdc7485d76f642fa63e10c89bae321ed8c0bda3e4252d7a1db1fac",
+    "vendor/three.core.js": "e414ded00ef8fd3a54f6adecb3463c917dcd7794ca9d502065ef2ce1ca24d1a9",
+    "vendor/three.module.js": "ba0518f35b7abb06a7147ce22179b057bd5c5fa7cc09463d18c9a442a4f4cd67"
+  },
+  "bundleSha256": "398f87f1e23b4bab195dd04ee597986043f32c1ed544efb3afeee1647a53f558"
+}
